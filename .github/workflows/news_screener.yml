@@ -28,6 +28,6 @@ jobs:
 
       - name: Run News Screener
         env:
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DISCORD_WEBHOOK: https://discord.com/api/webhooks/1584961488647618562/dRxCpUKm_Z1v7qhuYhsGO8N9xvCDCoMYIsFYBLJk86m19Sru7uhjsAcNl5arwRWi-T4g
         run: |
           python news_screener.py
