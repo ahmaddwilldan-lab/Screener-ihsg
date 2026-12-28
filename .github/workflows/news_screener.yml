@@ -29,12 +29,12 @@ jobs:
 
       - name: Check Discord Configuration
         env:
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DISCORD_WEBHOOK: ${{ secrets.STOCK_NEWS_DISCORD_WEBHOOK }}
         run: |
           python -c "import os; assert os.getenv('DISCORD_WEBHOOK'), 'DISCORD_WEBHOOK belum diatur di GitHub Secrets'; print('Discord Webhook berhasil terdeteksi')"
 
       - name: Run News Screener
         env:
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DISCORD_WEBHOOK: ${{ secrets.STOCK_NEWS_DISCORD_WEBHOOK }}
         run: |
           python news_screener.py
