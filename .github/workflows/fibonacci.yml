@@ -39,4 +39,4 @@ jobs:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           TICKERS: "BBCA.JK,BBRI.JK,ANTM.JK,BRMS.JK,DEWA.JK"
         run: |
-          python main.py
+          python fibonacci_screener.py
